@@ -40,14 +40,42 @@ Open http://localhost:5173
 - **Lexicon of Power** — Save and collect your forged words
 - **Progress Tracking** — Visualize your consciousness curve over time
 
+## Mobile App (React Native + Expo)
+
+The Expo app lives in `mobile/` as a separate package, so it doesn't interfere
+with the Vite web build.
+
+```bash
+cd mobile
+npm install
+npm start          # Metro bundler + QR code for Expo Go
+```
+
+Then scan the QR code with **Expo Go** (iOS/Android), or:
+
+```bash
+npm run android    # Android emulator/device
+npm run ios        # iOS simulator (macOS only)
+npm run web        # React Native Web in the browser
+```
+
+The mobile app is currently a starter shell — the WordWise features still live
+in the web app under `src/`.
+
 ## Stack
 
+### Web
 - React 18 + TypeScript
 - Vite
 - Tailwind CSS
 - React Router v6
 - Recharts (progress charts)
 - Claude claude-opus-4-6 (via Anthropic API)
+
+### Mobile
+- Expo SDK 57
+- React Native 0.86
+- React 19 + TypeScript
 
 ## Cost
 
