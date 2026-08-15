@@ -27,6 +27,16 @@ npm run dev
 
 Open http://localhost:5173
 
+### 4. Run the mobile app (optional)
+```bash
+cd mobile
+npm install
+npm start
+```
+
+Press `i` for iOS, `a` for Android, or `w` for web. See [mobile/README.md](mobile/README.md) for
+details on how the two clients share code.
+
 ---
 
 ## What You Get
@@ -42,12 +52,21 @@ Open http://localhost:5173
 
 ## Stack
 
+**Web** (repo root)
 - React 18 + TypeScript
 - Vite
 - Tailwind CSS
 - React Router v6
 - Recharts (progress charts)
 - Claude claude-opus-4-6 (via Anthropic API)
+
+**Mobile** (`mobile/`)
+- React Native 0.86 + React 19
+- Expo SDK 57
+- Expo Router (file-based navigation)
+
+Both clients share the domain layer — types, the Hawkins scale, and the etymology/neologism/wisdom
+banks — via the `@shared/*` alias.
 
 ## Cost
 

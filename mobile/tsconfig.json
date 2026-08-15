@@ -1,0 +1,24 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/assets/*": ["./assets/*"],
+      "@shared/*": ["../src/*"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    // Only the platform-agnostic slice of the web app is shared. The rest of
+    // ../src is Vite/DOM-specific (import.meta.env, jsPDF, canvas) and must not
+    // be pulled into the native program.
+    "../src/types.ts",
+    "../src/hawkins.ts",
+    "../src/data/**/*.ts"
+  ],
+  "exclude": ["node_modules"]
+}
